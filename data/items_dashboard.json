@@ -29,7 +29,7 @@
         "showRangeSelector": "true",
         "connectSeparatedPoints": "true",
         "labelsDiv": "legdiv0",
-        "dateWindow": [1640542847932.4502, 1798222847932.4502],
+        "dateWindow": [1640625603614.564, 1798305603614.564],
         "width": "700",
         "height": "300"
       },
@@ -7683,7 +7683,7 @@
         "showRangeSelector": "true",
         "connectSeparatedPoints": "true",
         "labelsDiv": "legdiv1",
-        "dateWindow": [1640542854468.8289, 1798222854468.8289],
+        "dateWindow": [1640625610250.9417, 1798305610250.9417],
         "width": "700",
         "height": "300"
       },
@@ -16371,7 +16371,7 @@
         "showRangeSelector": "true",
         "connectSeparatedPoints": "true",
         "labelsDiv": "legdiv2",
-        "dateWindow": [1790446856027.0813, 1798222856027.0813],
+        "dateWindow": [1790529611952.853, 1798305611952.853],
         "width": "700",
         "height": "300"
       },
@@ -16416,12 +16416,6 @@
         "m^3/s/100m coastline"
       ],
       "data": [
-        [
-          "2026-09-27T00:00:00Z",
-          "62.8895",
-          "120.31241",
-          "44.280746"
-        ],
         [
           "2026-09-28T00:00:00Z",
           "32.326633",
@@ -16960,7 +16954,7 @@
         "showRangeSelector": "true",
         "connectSeparatedPoints": "true",
         "labelsDiv": "legdiv3",
-        "dateWindow": [1640542859023.4219, 1798222859023.4219],
+        "dateWindow": [1640625615278.7664, 1798305615278.7664],
         "width": "700",
         "height": "300"
       },
@@ -20981,7 +20975,7 @@
         "showRangeSelector": "true",
         "connectSeparatedPoints": "true",
         "labelsDiv": "legdiv4",
-        "dateWindow": [1640542877759.9148, 1798222877759.9148],
+        "dateWindow": [1640625634760.5471, 1798305634760.5471],
         "width": "700",
         "height": "300"
       },
